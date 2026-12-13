@@ -14,3 +14,4 @@
 - [2026-12-08 20:39 UTC] L2 Base Fee: 0.04 gwei | Priority: Nominal
 - [2026-12-11 01:44 UTC] L2 Base Fee: 0.03 gwei | Priority: Nominal
 - [2026-12-11 10:55 UTC] L2 Base Fee: 0.04 gwei | Priority: Nominal
+- [2026-12-13 00:19 UTC] L2 Base Fee: 0.08 gwei | Priority: Nominal
